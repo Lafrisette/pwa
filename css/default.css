@@ -1,0 +1,175 @@
+@charset "UTF-8";
+
+/*****************************************************************************/
+
+:root
+{
+	--color_background_light: whitesmoke;
+	--color_background_dark: lightslategray;
+	
+	--color_foreground_light: white;
+	--color_foreground_dark: darkslategray;
+	--color_foreground_error: crimson;
+	
+	--color_border: darkslategray;
+	
+	--color_shadow: darkslategray;
+}
+
+*,
+*::before,
+*::after
+{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+header, main, footer, aside, section, article
+{
+	display: block;
+}
+
+/*****************************************************************************/
+
+body
+{
+	background-color: var(--color_background_light);
+	color: var(--color_foreground_dark);
+	font-size: 1em;
+	font-family: Arial;
+}
+
+h1
+{
+	font-size: 3rem;
+	line-height: 3.5rem;
+	margin: 2rem;
+}
+
+h2
+{
+	background-color: var(--color_background_dark);
+	border-bottom: 2px solid var(--color_border);
+	border-top: 2px solid var(--color_border);
+	box-shadow: 0px 0px 10px var(--darkslategray) inset;
+	color: var(--color_foreground_light);
+	font-size: 1.5rem;
+	line-height: 2rem;
+	margin: 2rem 0;
+	padding: 0.5rem 2rem;
+}
+
+p
+{
+	margin-top: 1rem;
+}
+
+li
+{
+	margin: 0.5rem 0 0 1.5rem;
+}
+
+fieldset
+{
+	border-color: var(--color_border);
+	border-width: 2px;
+}
+
+fieldset legend
+{
+	padding: 0 0.5rem;
+}
+
+label
+{
+	user-select: none;
+}
+
+button
+{
+	color: var(--color_foreground_dark);
+	font-size: 1rem;
+	font-weight: bold;
+	height: 3rem;
+	margin-left: 1rem;
+	padding: 0 0.5rem;
+}
+
+main > article > section
+{
+	margin: 2rem 2rem 8rem 2rem;
+}
+
+main > article section
+{
+	display: flex;
+}
+
+main > article section.Column
+{
+	flex-direction: column;
+}
+
+main > article section.Bottom
+{
+	align-items: flex-end;
+}
+
+footer
+{
+	background-color: var(--color_background_dark);
+	border-bottom: 2px solid var(--color_border);
+	border-top: 2px solid var(--color_border);
+	box-shadow: 0px 0px 10px var(--darkslategray) inset;
+	color: var(--color_foreground_light);
+	font-style: italic;
+	font-size: 1rem;
+	font-weight: bold;
+	line-height: 2rem;
+	padding: 0.5rem 0;
+	text-align: center;
+}
+
+footer a
+{
+	color: var(--color_foreground_light);
+	text-decoration: none;
+}
+
+footer a:hover
+{
+	border-bottom: 1px solid var(--color_foreground_light);
+}
+
+/*****************************************************************************/
+
+section > div
+{
+	min-width: 350px;
+}
+
+fieldset
+{
+	margin-right: 2rem;
+	padding: 0.5rem 1rem 1rem 1rem;
+	width: 100%;
+}
+
+legend
+{
+	font-weight: bold;
+}
+
+progress
+{
+	margin-top: 1rem;
+	width: 100%;
+}
+
+select
+{
+	margin: 0 0.5rem;
+}
+
+/*****************************************************************************/
